@@ -1,0 +1,7 @@
+/Users/natalia_chabaeva/matrix/2 attempt/build/CMakeFiles/matrix_example.dir
+/Users/natalia_chabaeva/matrix/2 attempt/build/CMakeFiles/edit_cache.dir
+/Users/natalia_chabaeva/matrix/2 attempt/build/CMakeFiles/rebuild_cache.dir
+/Users/natalia_chabaeva/matrix/2 attempt/build/CMakeFiles/list_install_components.dir
+/Users/natalia_chabaeva/matrix/2 attempt/build/CMakeFiles/install.dir
+/Users/natalia_chabaeva/matrix/2 attempt/build/CMakeFiles/install/local.dir
+/Users/natalia_chabaeva/matrix/2 attempt/build/CMakeFiles/install/strip.dir

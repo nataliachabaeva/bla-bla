@@ -1,0 +1,4 @@
+/usr/local/include/matrix/matrix.hpp
+/usr/local/lib/cmake/matrix/matrixTargets.cmake
+/usr/local/lib/cmake/matrix/matrixConfig.cmake
+/usr/local/lib/cmake/matrix/matrixConfigVersion.cmake
